@@ -27,7 +27,10 @@
     "content:dementia-app": "node --import tsx scripts/case-studies/compile-case-study.ts dementia-app",
     "content:recipe": "node --import tsx scripts/case-studies/compile-case-study.ts recipe",
     "content:thaihom": "node --import tsx scripts/case-studies/compile-case-study.ts thaihom",
-    "validate:data": "node --import tsx scripts/validate-data.ts"
+    "validate:data": "node --import tsx scripts/validate-data.ts",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "test-storybook": "vitest --project=storybook"
   },
   "dependencies": {
     "framer-motion": "^12.23.0",
@@ -37,16 +40,30 @@
     "react-dom": "19.1.0"
   },
   "devDependencies": {
+    "@chromatic-com/storybook": "^5.6.2",
     "@eslint/eslintrc": "^3",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/addon-vitest": "^11.1.0",
+    "@storybook/nextjs-vite": "^11.1.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@typescript-eslint/eslint-plugin": "^8.46.0",
+    "@typescript-eslint/parser": "^8.46.0",
+    "@vitest/browser-playwright": "^4.1.12",
+    "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9",
     "eslint-config-next": "15.5.15",
+    "eslint-plugin-storybook": "^11.1.0",
+    "playwright": "^1.66.1",
+    "storybook": "^11.1.0",
     "tailwindcss": "^4",
     "tsx": "^4",
-    "typescript": "^5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12",
     "yaml": "^2.9.0"
   }
 }

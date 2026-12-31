@@ -88,6 +88,13 @@ export function HeroSection({
               <Link className="btn-text" href={secondaryCta.href}>
                 {secondaryCta.label} <span aria-hidden>→</span>
               </Link>
+              <a
+                className="btn btn-gold"
+                href={siteConfig.resume.downloadHref}
+                download={siteConfig.resume.filename}
+              >
+                Download CV
+              </a>
             </SnapItem>
           </SnapSectionReveal>
         </div>

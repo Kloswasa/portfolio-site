@@ -90,6 +90,7 @@ Keep `design-tokens/tokens.*.json` `font.*` values aligned, then run `npm run to
 ## Repository structure
 
 ```
+.storybook/            # Storybook config, preview decorator, and shared story fixtures
 app/                   # Next.js App Router routes + favicon.ico
   components/          # Component gallery (/components) + catalog.ts
 src/
@@ -137,7 +138,8 @@ Components are organized in **layers** (generic → specific). A component may i
 
 - **Named exports only** — no default exports in `src/components/`.
 - **No barrel files** — import directly from the component file (e.g. `@/src/components/ui/Badge`), not from an `index.ts`.
-- **No demo files in production tree** — gallery demos belong in `app/components/`.
+- **No gallery demo files in production tree** — `/components` gallery demos belong in `app/components/`.
+- **Storybook stories live next to components** — `Component.stories.tsx` sits beside `Component.tsx` under `src/components/`; shared story fixtures live in `src/lib/storybook/`.
 - **Catalog paths must exist** — `npm run validate:data` checks every `.tsx` path in the catalog.
 
 ---
