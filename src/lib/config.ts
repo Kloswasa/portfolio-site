@@ -18,7 +18,7 @@ export const siteConfig = {
     /** Same-origin file route. A direct Drive link opens the Drive page on mobile. */
     downloadHref: "/cv",
     sourceHref:
-      "https://drive.usercontent.google.com/download?id=1nkG1fe-w0nRGXvikKYSKybnOvuI4b6gq&export=download",
+      "https://drive.google.com/file/d/1o_iAggFaPysp9EwzOIhyJ2CyyAkz_Ivk/view?usp=sharing",
   },
 
   site: {
