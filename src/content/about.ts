@@ -100,6 +100,13 @@ export const ABOUT_TIMELINE_ACTION: AboutTimelineAction = {
 
 export const ABOUT_TIMELINE: AboutTimelineEntry[] = [
   {
+    year: "2022\u2013Present",
+    role: "Freelance Designer",
+    place: "Self-employed · Project-based · Thailand and Melbourne",
+    note: "Project-based work across Thailand and Melbourne, currently designing packaging and refreshing the catalogue for Haiku in Camberwell. Market research sets a distinct direction; packaging, product, print, and Rhinoceros renders then move through production, supplier issues, and the social and icon work around them.",
+    tag: "Present",
+  },
+  {
     year: "2025\u20132026",
     role: "Product Designer",
     place: "Vision Verse · Remote (Sydney) · Contract",
@@ -119,14 +126,6 @@ export const ABOUT_TIMELINE: AboutTimelineEntry[] = [
     place: "Swinburne University x Practera x VirtualCC · Melbourne",
     note: "16 hours to reframe a brief: a 50+ year olds workforce and an underserved patient group, paired by shared experience rather than shared roof. First place among 8 teams.",
     tag: "Award",
-  },
-  {
-    year: "2022\u20132024",
-    role: "Freelance Designer",
-    place: "Self-employed",
-    note:  "2D and 3D work across multiple design fields as a multidisciplinary designer. Research-led design that found the line between what a brand wanted to say and what its market actually needed to hear."
-    ,
-    tag: "2.5 yrs",
   },
   {
     year: "2019\u20132022",

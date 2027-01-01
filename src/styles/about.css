@@ -400,7 +400,7 @@
 
 .about-record__row {
   display: grid;
-  grid-template-columns: 56px 1fr;
+  grid-template-columns: var(--spacing-24) 1fr;
   gap: var(--spacing-4);
   align-items: baseline;
   padding: var(--spacing-6) 0;
